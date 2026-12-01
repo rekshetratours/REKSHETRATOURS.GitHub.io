@@ -66,7 +66,7 @@
       var isNew=(new Date(today)-new Date(u.date))<=3*864e5;
       return '<div class="card"><span class="tag'+(u.important?' imp':'')+'">'+esc(u.tag)+'</span>'+
         (isNew?'<span class="new">NEW</span>':'')+'<span class="date">'+esc(u.date)+'</span>'+
-        '<p>'+esc(u.te)+'</p>'+(u.en?'<div class="en">'+esc(u.en)+'</div>':'')+'</div>';
+        '<p>'+esc(u.te)+'</p>'+(u.img?'<img src="'+esc(u.img)+'" alt="'+esc(u.short||u.tag)+'" loading="lazy" style="display:block;width:100%;max-width:420px;height:auto;border-radius:10px;margin:10px 0 4px">':'')+(u.en?'<div class="en">'+esc(u.en)+'</div>':'')+'</div>';
     }).join(""):'<div class="card">ఈ విభాగంలో నవీకరణలు లేవు.</div>';
   }
   fetch("updates.json?v="+Date.now()).then(function(r){return r.json()}).then(function(all){
