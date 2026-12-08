@@ -8,3 +8,6 @@
   window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
   gtag('js',new Date()); gtag('config',GA_ID,{anonymize_ip:true});
 })();
+
+/* Load the language selector on every page */
+(function(){var s=document.createElement('script');s.src='/lang.js';s.defer=true;document.head.appendChild(s);})();
