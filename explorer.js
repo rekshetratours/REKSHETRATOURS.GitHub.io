@@ -1,6 +1,6 @@
 
 const PLACES = [
-  {name:"Kaleshwaram Temple", page:"sri-kaleshwara-muktheeshwara-swamy.html", q:"Sri Kaleshwara Mukteshwara Swamy Temple, Kaleshwaram, Telangana", tel:"కాలేశ్వరం ఆలయం", type:"Temple", dist:0, angle:0, r:0, cat:"temple", desc:"Sri Kaleshwara Mukteshwara Swamy Temple is a major pilgrimage destination known for its spiritual significance, Triveni Sangamam and rich cultural heritage."},
+  {name:"Kaleshwaram Temple", page:"sri-kaleshwara-muktheeshwara-swamy.html", q:"Sri Kaleshwara Mukteshwara Swamy Temple, Kaleshwaram, Telangana", tel:"కాళేశ్వరం ఆలయం", type:"Temple", dist:0, angle:0, r:0, cat:"temple", desc:"Sri Kaleshwara Mukteshwara Swamy Temple is a major pilgrimage destination known for its spiritual significance, Triveni Sangamam and rich cultural heritage."},
   {name:"Triveni Sangamam", page:"triveni-sangamam.html", tel:"త్రివేణి సంగమం", type:"Theertha", dist:0.5, angle:200, r:1, cat:"theertha", desc:"The sacred confluence of three rivers beside Kaleshwaram temple, a key ritual bathing site for pilgrims."},
   {name:"Adi Mukteshwara Temple", page:"adi-muktheeshwara.html", tel:"ఆది ముక్తేశ్వర ఆలయం", type:"Temple", dist:1, angle:340, r:1, cat:"temple", desc:"An ancient shrine near Kaleshwaram associated with the presiding deity's earliest legend."},
   {name:"Panakanti Brahmana Satram", page:"stay.html", q:"Panakanti Brahmana Satram, Gundam Cheruvu Colony, Adi Mukteshwaralayam Road, Kaleshwaram, Telangana 505504", tel:"పనకంటి బ్రాహ్మణ సత్రం", type:"Satram", dist:1, angle:110, r:1, cat:"heritage", desc:"A traditional choultry near Kaleshwaram offering rest and stay for pilgrims and devotees visiting the temple."},
@@ -19,10 +19,19 @@ const PLACES = [
   {name:"Ramalingeshwara Swamy Temple – Chennur", q:"Ramalingeswara Swamy Temple, Chennur, Telangana", tel:"రామలింగేశ్వర స్వామి ఆలయం – చెన్నూరు", type:"Temple", dist:32, angle:300, r:3, cat:"temple", desc:"Sri Ramalingeshwara Swamy temple in Chennur town."},
   {name:"Kalaratri Mahakali Temple – Chennur", q:"Kalaratri Mahakali Temple, Chennur, Telangana", tel:"కాళరాత్రి మహాకాళి ఆలయం – చెన్నూరు", type:"Temple", dist:32, angle:315, r:3, cat:"temple", desc:"The Kalaratri Mahakali shakti shrine at Chennur."},
   {name:"Manthani Temples", page:"manthani-temples.html", tel:"మంథని ఆలయాలు", type:"Temple Group", dist:45, angle:340, r:3, cat:"temple", desc:"The farthest cluster on the 50km circuit, known for its riverside temple architecture."},
-  {name:"Kodavatanch (Kotancha) Temple", q:"Kodavatancha Temple, Telangana", tel:"కొడవటంచ ఆలయం", type:"Temple", dist:45, angle:355, r:3, cat:"temple", desc:"Self-manifested Sri Lakshmi Narasimha Swamy shrine at Kodavatanch, Regonda mandal, famed for its Brahmotsavams. (Approx. distance)"},
+  {name:"Kodavatanch (Kotancha) Temple", q:"Kodavatancha Temple, Regonda, Telangana", tel:"కొడవటంచ ఆలయం", type:"Temple", dist:45, angle:355, r:3, cat:"temple", desc:"Self-manifested Sri Lakshmi Narasimha Swamy shrine at Kodavatanch, Regonda mandal, famed for its Brahmotsavams. (Approx. distance)"},
   {name:"Sundilla Lakshmi Narasimha Swamy Temple", q:"Sundilla Lakshmi Narasimha Swamy Temple, Telangana", tel:"సుందిళ్ళ లక్ష్మీ నరసింహ స్వామి ఆలయం", type:"Temple", dist:55, angle:15, r:4, cat:"temple", ext:true, desc:"Lakshmi Narasimha Swamy temple at Sundilla, beyond Manthani on the extended circuit. (Approx. distance)"},
   {name:"Sundilla (Parvathi) Barrage", q:"Sundilla Barrage (Parvathi Barrage), Telangana", tel:"సుందిళ్ళ (పార్వతి) బ్యారేజ్", type:"Barrage / Project", dist:55, angle:30, r:4, cat:"barrage", ext:true, desc:"The third barrage of the Kaleshwaram Lift Irrigation Project on the Godavari, near Manthani. Can be combined with the Sundilla temple. (Approx. distance)"},
   {name:"Hemachala Lakshmi Narasimha Swamy Temple – Mallur", q:"Hemachala Lakshmi Narasimha Swamy Temple, Mallur, Mangapet, Telangana", tel:"హేమాచల లక్ష్మీ నరసింహ స్వామి ఆలయం – మల్లూరు", type:"Temple", dist:110, angle:150, r:4, cat:"temple", ext:true, desc:"The forest-set Hemachalam temple at Mallur (Mangapet mandal) with a self-manifested Narasimha deity. Far from Kaleshwaram, so plan as a separate extended-circuit day. (Approx. distance)"},
+  {name:"Mandavi Sangamam", page:"mandavi-sangamam.html", q:"18.709332,79.82106", tel:"మాండవి సంగమం", type:"Theertha", dist:20, angle:215, r:2, cat:"theertha", desc:"Confluence of the Maneru and Godavari near Damerakunta."},
+  {name:"Yamakonam", page:"yamakonam.html", q:"Yamakonam, Kaleshwaram Temple", tel:"యమకోణం", type:"Temple Feature", dist:0, angle:20, r:1, cat:"temple", desc:"A triangular passage inside the Kaleshwaram temple premises."},
+  {name:"Gundam Cheruvu (Yama Gundam)", page:"gundam-cheruvu.html", q:"Gundam Cheruvu, Kaleshwaram, Telangana", tel:"యమగుండం (గుండం చెరువు)", type:"Theertha", dist:null, angle:100, r:1, cat:"theertha", desc:"The sacred Yama Gundam of Kaleshwaram, now called Gundam Cheruvu."},
+  {name:"Sangameshwara Temple", page:"sangameshwara-eleshwaram.html", q:"Sangameshwara Temple, Kaleshwaram, Telangana", tel:"సంగమేశ్వరుడు", type:"Temple", dist:null, angle:185, r:1, cat:"temple", desc:"Panchakrosha parikrama shrine near the river confluence."},
+  {name:"Sarpakara Narasimha Kshetram", page:"sarvakara-narasimha-kshetram.html", q:"18.877583,79.812085", tel:"సర్పాకార నరసింహ క్షేత్రం – అక్కిపల్లి", type:"Temple", dist:null, angle:315, r:2, cat:"temple", desc:"Narasimha kshetram at Akkipalli on the Panchakrosha parikrama."},
+  {name:"Ratnachala Bhairava – Parupelli", page:"ratnachala-bhairava-parupelli.html", q:"18.886906,79.848981", tel:"రత్నాచల భైరవుడు – పారుపల్లి", type:"Temple", dist:null, angle:290, r:2, cat:"temple", desc:"Bhairava kshetram at Parupelli on the Panchakrosha parikrama."},
+  {name:"Kattarasala Mallanna", page:"kattarasala-mallanna.html", q:"18.832423,79.782574", tel:"కత్తరసాల మల్లన్న", type:"Temple", dist:null, angle:240, r:2, cat:"temple", desc:"Mallanna kshetram on the Panchakrosha parikrama."},
+  {name:"Shiva Keshava Kshetram – Suraram", page:"shiva-keshava-suraram.html", q:"18.702372,80.035634", tel:"శివ నారాయణ క్షేత్రం – సూరారం", type:"Temple", dist:null, angle:130, r:3, cat:"temple", desc:"Shiva Narayana kshetram at Suraram on the Panchakrosha parikrama."},
+  {name:"Sironcha", page:"sironcha.html", q:"Sironcha, Maharashtra", tel:"సిరొంచ", type:"Town", dist:null, angle:0, r:1, cat:"heritage", desc:"Telugu-speaking border town in Maharashtra, across the rivers from Kaleshwaram."},
 ];
 const PALETTES = ["#e0995a,#a45a4a","#5b8fae,#2f6fae","#8fbf9a,#3f7a52","#c99a3d,#7a4fa0","#d98c8c,#7a1723","#a1c4d8,#2f6fae"];
 
@@ -40,7 +49,7 @@ PLACES.forEach((p,i)=>{
   row.innerHTML = `<div class="idx">${i+1}</div>
     <div class="thumb" style="background:${grad(i)}">${markerIcon(p.cat)}</div>
     <div class="info"><div class="name">${p.name}</div><div class="type">${p.type}</div></div>
-    <div class="dist">${p.dist} km</div>`;
+    <div class="dist">${p.dist==null ? '' : p.dist + ' km'}</div>`;
   row.addEventListener('click', ()=>showDetail(p,i));
   list.appendChild(row);
 
@@ -64,9 +73,9 @@ PLACES.forEach((p,i)=>{
 function showDetail(p,i){
   document.getElementById('dName').textContent = p.name;
   document.getElementById('dNameTel').textContent = p.tel;
-  document.getElementById('dDist').textContent = p.dist + ' km';
+  document.getElementById('dDist').textContent = p.dist==null ? '—' : p.dist + ' km';
   document.getElementById('dType').textContent = p.type;
-  document.getElementById('dTime').textContent = Math.max(1, Math.round(p.dist*2)) + ' min';
+  document.getElementById('dTime').textContent = p.dist==null ? '—' : Math.max(1, Math.round(p.dist*2)) + ' min';
   document.getElementById('dDesc').textContent = p.desc;
   const dp = document.querySelector('.detail-photo');
   dp.style.background = grad(i);
@@ -76,7 +85,7 @@ function showDetail(p,i){
   // Get Directions -> selected place (not always the main temple)
   const dir = document.getElementById('dDir');
   if(dir){
-    const q = p.q || (p.name + (p.dist < 18 ? ', Kaleshwaram, Telangana' : ', Telangana'));
+    const q = p.q || (p.name + (p.dist != null && p.dist < 18 ? ', Kaleshwaram, Telangana' : ', Telangana'));
     dir.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(q) + '&travelmode=driving';
   }
 }
