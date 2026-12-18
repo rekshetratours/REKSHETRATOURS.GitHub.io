@@ -29,7 +29,9 @@ window.KAL = {
     { te:"రామేశ్వర లింగం – గోదావరి రేవు, చెన్నూరు", en:"Rameshwara Lingam – Godavari Revu, Chennur", page:"rameshwara-lingam-chennur.html" },
     { te:"అంబ అగస్తేశ్వర లింగం – చెన్నూరు", en:"Amba Agastheeshwara Lingam – Chennur", page:"amba-agastheeshwara-chennur.html" },
     { te:"సర్వాకార నారసింహ క్షేత్రం", en:"Sarvakara Narasimha Kshetram", page:"sarvakara-narasimha-kshetram.html" },
-    { te:"రత్నాచల భైరవుడు – పారుపల్లి", en:"Ratnachala Bhairava – Parupelli", page:"ratnachala-bhairava-parupelli.html" }
+    { te:"రత్నాచల భైరవుడు – పారుపల్లి", en:"Ratnachala Bhairava – Parupelli", page:"ratnachala-bhairava-parupelli.html" },
+    { te:"ప్రతాపగిరి గుట్ట (గొంతెమ్మ గుట్ట)", en:"Prathapagiri Gutta (Gontemma Gutta)", page:"prathapagiri-gutta-gontemma-gutta.html" },
+    { te:"శ్రీ దత్తాత్రేయ స్వామి దేవాలయం – ధన్వాడ", en:"Sri Dattatreya Swami Temple – Dhanwada", page:"dattatreya-swami-dhanwada.html" }
   ],
 
   // ===== సంగమములు  (sangamamulu.html) =====
