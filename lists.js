@@ -26,7 +26,7 @@
     var arr = D[el.getAttribute('data-kal-list')] || [];
     var numbered = el.hasAttribute('data-numbered');
     if (!arr.length) {
-      el.innerHTML = '<div class="kal-empty">' + esc(el.getAttribute('data-empty') || 'వివరాలు త్వరలో జోడించబడతాయి.') + '</div>';
+      el.innerHTML = '<div class="kal-empty">' + esc(el.getAttribute('data-empty') || '') + '</div>';
       return;
     }
     el.innerHTML = arr.map(function (d, i) { return card(d, i, numbered); }).join('');

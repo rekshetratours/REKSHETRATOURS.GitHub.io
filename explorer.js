@@ -100,7 +100,7 @@ document.querySelectorAll('.chip[data-filter]').forEach(chip=>{
 });
 const emptyMsg = document.createElement('div');
 emptyMsg.style.cssText = 'display:none;padding:18px;color:#7a6a5a;font-size:.9rem;text-align:center';
-emptyMsg.textContent = 'ఈ విభాగంలో ప్రదేశాలు త్వరలో చేరుస్తాము / Places coming soon.';
+emptyMsg.textContent = '';
 list.appendChild(emptyMsg);
 
 document.querySelectorAll('.chip[data-filter]').forEach(chip=>{
